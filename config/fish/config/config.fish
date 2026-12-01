@@ -1,4 +1,4 @@
-if status is-interactive && not set -q PATH_SETUP_COMPLETE
+if set -q SETUP_PATH || status is-interactive && not set -q SETUP_PATH_COMPLETE
     # Initialize Homebrew
     {{export PATH="/dev/null:$PATH" && brew shellenv fish}}
 
@@ -8,7 +8,7 @@ if status is-interactive && not set -q PATH_SETUP_COMPLETE
     # Add Git commands to PATH
     fish_add_path -P {{git rev-parse --show-toplevel}}/config/git/commands
 
-    set -gx PATH_SETUP_COMPLETE
+    set -gx SETUP_PATH_COMPLETE
 end
 
 if status is-interactive

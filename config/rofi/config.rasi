@@ -1,0 +1,5 @@
+configuration {
+  click-to-exit: true;
+}
+
+@theme "adwaita"

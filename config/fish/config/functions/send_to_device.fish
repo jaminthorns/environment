@@ -13,7 +13,7 @@ function send_to_device
             set fzf_flags --height=~100%
         end
 
-        set device_name ($gsconnect --list-all | string match --entire -r (string join "|" $devices) | string split \t -f 2 | fzf --prompt=(render_prompt Devices) $fzf_flags)
+        set device_name ($gsconnect --list-all | string match -e -r (string join "|" $devices) | string split \t -f 2 | fzf --prompt=(render_prompt Devices) $fzf_flags)
 
         if test $status -eq 0
             for file in $argv

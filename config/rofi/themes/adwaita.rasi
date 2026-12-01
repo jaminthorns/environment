@@ -1,0 +1,60 @@
+* {
+  foreground: #ffffff;
+  background: #36363A;
+  placeholder: #9a9996;
+  accent: #3584e4;
+  border: #424247;
+  surface: rgba(255, 255, 255, 0.08);
+  scrollbar: rgba(255, 255, 255, 0.25);
+
+  background-color: transparent;
+  text-color: @foreground;
+  font: "Adwaita Sans 14";
+}
+
+window {
+  padding: 8px;
+  width: 540px;
+  border: 1px solid;
+  border-radius: 16px;
+  border-color: @border;
+  background-color: @background;
+}
+
+mainbox {
+  spacing: 8px;
+}
+
+inputbar {
+  children: [ entry ];
+  padding: 12px;
+  border: 2px;
+  border-radius: 8px;
+  border-color: @accent;
+  background-color: @surface;
+}
+
+entry {
+  placeholder-color: @placeholder;
+}
+
+listview {
+  lines: 5;
+  scrollbar: true;
+}
+
+scrollbar {
+  padding: 0 0 0 4px;
+  handle-color: @scrollbar;
+  handle-rounded-corners: true;
+}
+
+element {
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+element selected {
+  text-color: @foreground;
+  background-color: @accent;
+}
