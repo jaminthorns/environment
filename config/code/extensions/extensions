@@ -11,8 +11,6 @@ earshinov.filter-lines
 earshinov.permute-lines
 esbenp.prettier-vscode
 expertlsp.expert
-github.vscode-github-actions
-github.vscode-pull-request-github
 golang.go
 hangxingliu.vscode-systemd-support
 humao.rest-client
@@ -23,12 +21,10 @@ mark-wiemer.vscode-autohotkey-plus-plus
 mitchdenny.ecdc
 mrorz.language-gettext
 ms-azuretools.vscode-containers
-ms-vscode-remote.remote-containers
 ms-vscode-remote.remote-wsl
 phoenixframework.phoenix
 renesaarsoo.sql-formatter-vsc
 rust-lang.rust-analyzer
-stubedston.align-text
 sumneko.lua
 swindh.enumerator
 tamasfe.even-better-toml

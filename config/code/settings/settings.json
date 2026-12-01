@@ -120,8 +120,6 @@
   "gitsquatch.gitCommands.revisionDiff": "git idiff ${fromRevision} ${toRevision}",
   "gitsquatch.gitCommands.stringSearch": "git ilog ${revision} ${searches}",
 
-  "githubPullRequests.pullBranch": "never",
-
   "projectManager.sortList": "Recent",
   "projectManager.showProjectNameInStatusBar": false,
 
