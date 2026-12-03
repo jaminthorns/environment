@@ -7,7 +7,7 @@ function read_config {
     while read -r substitution; do
       local command=${substitution/#"{{"}
       local command=${command/%"}}"}
-      local value=$(eval $command)
+      local value=$(eval "$command")
 
       local file=${file/"$substitution"/$value}
     done <<< "$substitutions"

@@ -3,7 +3,6 @@
   background: #36363A;
   placeholder: #9a9996;
   accent: #3584e4;
-  border: #424247;
   surface: rgba(255, 255, 255, 0.08);
   scrollbar: rgba(255, 255, 255, 0.25);
 
@@ -13,23 +12,20 @@
 }
 
 window {
-  padding: 8px;
-  width: 540px;
-  border: 1px solid;
-  border-radius: 16px;
-  border-color: @border;
+  padding: 2mm;
+  width: 150mm;
   background-color: @background;
 }
 
 mainbox {
-  spacing: 8px;
+  spacing: 2mm;
 }
 
 inputbar {
   children: [ entry ];
-  padding: 12px;
-  border: 2px;
-  border-radius: 8px;
+  padding: 3mm;
+  border: 0.75mm;
+  border-radius: 2mm;
   border-color: @accent;
   background-color: @surface;
 }
@@ -44,17 +40,17 @@ listview {
 }
 
 scrollbar {
-  padding: 0 0 0 4px;
+  padding: 0 0 0 1mm;
   handle-color: @scrollbar;
   handle-rounded-corners: true;
+  handle-width: 2mm;
 }
 
 element {
-  padding: 8px 12px;
-  border-radius: 8px;
+  padding: 2mm 3mm;
+  border-radius: 2mm;
 }
 
 element selected {
-  text-color: @foreground;
   background-color: @accent;
 }

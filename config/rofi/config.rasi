@@ -1,5 +1,6 @@
 configuration {
   click-to-exit: true;
+  dpi: {{xrdb -query | grep Xft.dpi | cut -f 2}};
 }
 
 @theme "adwaita"
