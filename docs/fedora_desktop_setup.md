@@ -39,16 +39,23 @@ To fix this, always update these through `dnf upgrade` instead of Software:
 sudo dnf upgrade --refresh "kernel*" "*nvidia*"
 ```
 
-Wait for the kernel module to rebuild:
+There should be messages about dracut failing:
 
-```sh
-modinfo nvidia -F version
+```
+dracut-install: Failed to find module 'nvidia'
 ```
 
-And rebuild initramfs:
+Which is because the NVIDIA kernel module is rebuilding in the background. Wait
+for it to finish building:
 
 ```sh
-sudo dracut --force
+ps --user akmods
+```
+
+And then rebuild initramfs for the latest kernel:
+
+```sh
+sudo dracut --force --kver $(dnf repoquery --installed --qf "%{evr}.%{arch}\n" kernel | sort -V | tail -n 1)
 ```
 
 ### Grant raw access to QMK keyboard
