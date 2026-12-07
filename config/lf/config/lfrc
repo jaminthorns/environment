@@ -85,7 +85,9 @@ map ae archive-extract
 map <gt> open-interactive-shell
 
 cmd edit &{{
-  code $fx
+  set path $fx
+  lf_vars_clear
+  code $path
 }}
 
 cmd preview-text ${{
