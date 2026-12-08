@@ -60,7 +60,7 @@
   "files.insertFinalNewline": true,
 
   "window.title": "${rootNameShort}${separator}${activeRepositoryBranchName}",
-  "window.titleSeparator": " • ",
+  "window.titleSeparator": " ⎇ ",
   "window.commandCenter": false,
   "window.autoDetectColorScheme": true,
 
