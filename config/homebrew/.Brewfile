@@ -31,7 +31,6 @@ brew "pgcli"
 brew "poppler"
 brew "rclone"
 brew "ripgrep"
-brew "rofi"
 brew "slides"
 
 cask "claude-code"

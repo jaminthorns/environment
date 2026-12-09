@@ -20,7 +20,6 @@ if os_status linux-desktop; then
   copy autostart "$HOME/.config/autostart"
   copy code/settings "$HOME/.config/Code/User"
   copy keymapper "$HOME/.config/keymapper"
-  copy rofi "$HOME/.config/rofi"
   copy run_or_raise "$HOME/.config/run-or-raise"
   copy systemd/services "$HOME/.config/systemd/user"
 
