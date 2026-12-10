@@ -23,6 +23,7 @@
   "workbench.editor.useModal": "off",
   "workbench.preferredLightColorTheme": "Coldark - Cold",
   "workbench.preferredDarkColorTheme": "Coldark - Dark",
+  "workbench.iconTheme": "vscode-modern-icons",
   "workbench.startupEditor": "newUntitledFile",
   "workbench.settings.editor": "json",
   "workbench.layoutControl.enabled": false,
