@@ -49,4 +49,5 @@ keybind = ctrl+alt+f=text:\x06
 # Fix for Copyous
 keybind = ctrl+shift+insert=paste_from_clipboard
 
-{{read_local local.ghostty}}
+# Local config
+config-file = ?local.ghostty
