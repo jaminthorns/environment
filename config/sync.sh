@@ -35,7 +35,7 @@ if os_status linux-desktop; then
 fi
 
 if os_status mac-os || os_status linux-desktop; then
-  copy ghostty "$HOME/.config/ghostty"
+  copy ghostty/config "$HOME/.config/ghostty"
 fi
 
 if os_status linux-wsl; then

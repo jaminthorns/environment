@@ -1,0 +1,17 @@
+window {
+  border-style: solid;
+  border-width: 2px;
+  border-radius: var(--window-radius);
+}
+
+@media (prefers-color-scheme: dark) {
+  window {
+    border-color: #3c526d;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  window {
+    border-color: #8da1b9;
+  }
+}
