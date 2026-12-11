@@ -12,6 +12,7 @@ end
 git_interactive_command \
     --fzf-flag=--ansi \
     --fzf-flag=--multi \
+    --fzf-flag=--prompt=$(render_prompt Branches) \
     --main-view-name=branches \
     --items-variable=branches \
     --no-items-message="No branch selected." \

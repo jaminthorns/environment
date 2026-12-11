@@ -13,6 +13,7 @@ git_interactive_command \
     --fzf-flag=--ansi \
     --fzf-flag=--multi \
     --fzf-flag=--scheme=path \
+    --fzf-flag=--prompt=$(render_prompt Worktrees) \
     --main-view-name=worktrees \
     --items-variable=worktrees \
     --no-items-message="No worktree selected." \

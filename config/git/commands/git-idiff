@@ -48,8 +48,9 @@ git_interactive_command \
     --fzf-flag=--delimiter=$SEP \
     --fzf-flag=--freeze-left=1 \
     --fzf-flag=--keep-right \
+    --fzf-flag=--prompt=$(render_prompt Diff) \
     --fzf-flag=--header=$header \
-    --main-view-name=changes \
+    --main-view-name=diff \
     --items-variable=files \
     --no-items-message="No file selected." \
     --list-function=list_function \

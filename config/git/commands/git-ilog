@@ -94,11 +94,12 @@ git_interactive_command \
     --fzf-flag=--ansi \
     --fzf-flag=--multi \
     --fzf-flag=--scheme=history \
-    --fzf-flag="--footer=$(footer_function)" \
+    --fzf-flag=--prompt=$(render_prompt Log) \
+    --fzf-flag=--footer=$(footer_function) \
     --fzf-flag="--bind=alt-g:execute-silent($toggle_flag_command graph)+reload($list_command)+transform-footer($footer_command)" \
     --fzf-flag="--bind=alt-s:execute-silent($toggle_flag_command source)+reload($list_command)+transform-footer($footer_command)" \
     --fzf-flag="--bind=alt-f:execute-silent($toggle_flag_command follow)+reload($list_command)+transform-footer($footer_command)" \
-    --main-view-name=history \
+    --main-view-name=log \
     --items-variable=commits \
     --no-items-message="No commit selected." \
     --hyperlink-format="vscode://jaminthorns.gitsquatch/\$items:{path}:{line}" \
