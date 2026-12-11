@@ -34,6 +34,7 @@ set -a DELTA_FEATURES navigate-files
 git_interactive_command \
     --fzf-flag=--multi \
     --fzf-flag=--delimiter=: \
+    --fzf-flag=--prompt=$(render_prompt Stashes) \
     --fzf-flag=--footer=[d]rop \
     --fzf-flag="--bind=alt-d:execute($drop_stashes_command {+1})+reload($list_command)" \
     --main-view-name=stashes \

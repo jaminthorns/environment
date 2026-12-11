@@ -48,6 +48,7 @@ git_interactive_command \
     --fzf-flag=--delimiter=$SEP \
     --fzf-flag=--freeze-left=1 \
     --fzf-flag=--keep-right \
+    --fzf-flag=--prompt=$(render_prompt Diff) \
     --fzf-flag=--header=$header \
     --main-view-name=changes \
     --items-variable=files \

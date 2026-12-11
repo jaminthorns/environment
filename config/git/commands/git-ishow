@@ -9,7 +9,8 @@ set options (option_args $argv)
 set escaped_options (string escape -- $options)
 
 set header (git show --format= --shortstat $options -- $paths | string trim)
-set revision (git show --format=%H --no-patch $options)
+set long_revision (git show --format=%H --no-patch $options)
+set short_revision (git show --format=%h --no-patch $options)
 
 if test (count $header) -eq 0
     set header "No changes"
@@ -28,11 +29,12 @@ git_interactive_command \
     --fzf-flag=--freeze-left=1 \
     --fzf-flag=--keep-right \
     --fzf-flag=--scheme=path \
+    --fzf-flag=--prompt=$(render_prompt $short_revision) \
     --fzf-flag=--header=$header \
     --main-view-name=changes \
     --items-variable=files \
     --no-items-message="No file selected." \
-    --hyperlink-format="vscode://jaminthorns.gitsquatch/$revision:{path}:{line}" \
+    --hyperlink-format="vscode://jaminthorns.gitsquatch/$long_revision:{path}:{line}" \
     --list-function=list_function \
     --items-command="cut -d $SEP -f 2,4 | string split $SEP" \
     --view-command="git -C (git rev-parse --show-toplevel) show --format= $escaped_options -- \$items" \

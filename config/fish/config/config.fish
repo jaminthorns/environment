@@ -68,6 +68,7 @@ if status is-interactive
         "spinner:green" \
         "prompt:green" \
         "border:black" \
+        "scrollbar:bright-black"\
         "header:bright-black" \
         "footer:bright-black"
     set -gx FZF_DEFAULT_OPTS \
@@ -75,7 +76,9 @@ if status is-interactive
         --info=inline-right \
         --no-separator \
         --highlight-line \
-        --footer-border=none \
+        --input-border=bottom \
+        --header-border=bottom \
+        --footer-border=top \
         --preview-window=border-left \
         --prompt=(string escape "▶ ") \
         --pointer= \
