@@ -96,17 +96,8 @@ if status is-interactive
         --bind=ctrl-end:last \
         --color=(string join , $fzf_colors)
 
-    # Configure fzf.fish
-    set -g fzf_history_time_format "%F %r"
-    set -g fzf_directory_opts --prompt=(render_prompt Files) --bind=alt-enter:replace-query
-    set -g fzf_history_opts --prompt=(render_prompt History) --preview-window=border-top
-    set -g fzf_variables_opts --prompt=(render_prompt Variables)
-    set -g fzf_processes_opts --prompt=(render_prompt Processes) --preview-window=border-top
-    set -g fzf_fd_opts --unrestricted --exclude=.git
-    set -l fzf_preview_cmd "preview --width=\$FZF_PREVIEW_COLUMNS --height=\$FZF_PREVIEW_LINES"
-    set -gx fzf_preview_dir_cmd $fzf_preview_cmd
-    set -gx fzf_preview_file_cmd $fzf_preview_cmd
-    fzf_configure_bindings --directory=\cT --history=\cR --variables=\cB --processes=\cG --git_status --git_log
+    # Install fzf integration
+    fzf --fish | source
 
     # Customize Tide prompt
     set -gx tide_left_prompt_items pwd git
