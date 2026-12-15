@@ -67,6 +67,17 @@ zram-size=ram
 compression-algorithm=zstd
 ```
 
+### Allow USB docking to wake from suspend
+
+When docking the laptop when suspended, waking from USB devices doesn't work.
+This can be fixed by enabling wakeup for all root USB hubs.
+
+Create `/etc/udev/rules.d/90-usb-wake.rules`:
+
+```
+ACTION=="add", SUBSYSTEM=="usb", KERNEL=="usb*", ATTR{power/wakeup}="enabled"
+```
+
 ## Issues
 
 ### Touchpad ghost touches and degraded state
