@@ -1,0 +1,41 @@
+#!/usr/bin/env fish
+
+if set -q argv[1]
+    set action $argv[1]
+else
+    set action pause
+end
+
+switch $action
+    case pause
+        set stash_before (git rev-parse -q --verify refs/stash)
+        git stash push --include-untracked --message=handoff
+        set stash_after (git rev-parse -q --verify refs/stash)
+
+        if test "$stash_before" = "$stash_after"
+            echo "Nothing to hand off." >&2
+            exit 1
+        end
+
+        if not git push origin stash@{0}:refs/stashes/handoff
+            git stash pop --index
+            exit 1
+        end
+
+        git stash drop
+
+    case resume
+        git fetch origin refs/stashes/handoff || exit 1
+
+        if test (git rev-parse HEAD) != (git rev-parse FETCH_HEAD^1)
+            echo "Not up-to-date with handoff." >&2
+            exit 1
+        end
+
+        git stash apply --index FETCH_HEAD
+        and git push origin --delete refs/stashes/handoff
+
+    case "*"
+        echo "usage: git handoff ([pause] | resume)" >&2
+        exit 1
+end
