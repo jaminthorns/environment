@@ -68,8 +68,6 @@
 	map-styles = "bold purple => syntax #213043, bold cyan => syntax #213043, bold blue => syntax #3c526d, bold yellow => syntax #3c526d"
 [branch]
 	sort = -committerdate
-[commit]
-	cleanup = scissors
 [merge]
 	tool = code
 	autoStash = true
