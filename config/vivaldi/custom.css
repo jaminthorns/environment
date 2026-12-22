@@ -21,15 +21,15 @@
 }
 
 #browser.linux .window-buttongroup {
-  transform-origin: initial !important;
-}
-
-#browser.linux .window-buttongroup {
   position: initial !important;
   align-items: center;
   gap: 12px;
   padding-left: calc(10px * (1 / var(--uiZoomLevel)));
   padding-right: calc(10px * (1 / var(--uiZoomLevel)));
+}
+
+#browser.linux .window-buttongroup:first-child {
+  display: none;
 }
 
 #browser.linux .window-buttongroup button {
