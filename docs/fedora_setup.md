@@ -18,6 +18,7 @@ Documentation for general Fedora setup.
 - Discord (Software)
 - KeePassXC (Software)
 - Obsidian (Software)
+- Solaar (Software)
 - Spotify (Software)
 - Todoist (Software)
 - Vivaldi (Installation: https://vivaldi.com/download/)
@@ -25,7 +26,6 @@ Documentation for general Fedora setup.
 ### Gaming
 
 - BedrockOnLinux (Installation: https://wyze3306.github.io/BedrockOnLinux/#get)
-- Solaar (Software)
 - Steam (Software)
 
 ## Setup
