@@ -209,4 +209,7 @@
   { "key": "ctrl+f18", "command": "expandLineSelection", "when": "isWindows && textInputFocus" }, // Ctrl+L for selecting lines
   { "key": "ctrl+f19", "command": "quickInput.hide", "when": "isWindows && inQuickInput" }, // Ctrl+Esc for cancelling quick picker
   { "key": "ctrl+f20", "command": "workbench.action.terminal.sendSequence", "args": { "text": "\u001b " }, "when": "isWindows && terminalFocus" }, // Alt+Space for terminal program shortcuts
+
+  // Unbind Claude shortcuts
+  { "key": "ctrl+escape", "command": "-claude-vscode.focus" }, // Interferes with escaping from editor switcher
 ]
