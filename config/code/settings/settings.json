@@ -94,6 +94,7 @@
     "workbench.view.scm",
     "workbench.view.debug",
     "workbench.view.extensions",
+    "workbench.view.extension.claude-sidebar-secondary",
     "workbench.action.findInFiles",
     "projectManager.listProjectsNewWindow",
     "workbench.action.openSettings",
@@ -136,6 +137,9 @@
   "SQL-Formatter-VSCode.identifierCase": "lower",
 
   "markdown.extension.toc.updateOnSave": false,
+
+  "claudeCode.newLook": true,
+  "claudeCode.hideOnboarding": true,
 
   "[javascript][javascriptreact][typescript][typescriptreact][json][jsonc][markdown][html]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",

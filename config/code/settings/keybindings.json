@@ -210,6 +210,11 @@
   { "key": "ctrl+f19", "command": "quickInput.hide", "when": "isWindows && inQuickInput" }, // Ctrl+Esc for cancelling quick picker
   { "key": "ctrl+f20", "command": "workbench.action.terminal.sendSequence", "args": { "text": "\u001b " }, "when": "isWindows && terminalFocus" }, // Alt+Space for terminal program shortcuts
 
-  // Unbind Claude shortcuts
+  // Claude
   { "key": "ctrl+escape", "command": "-claude-vscode.focus" }, // Interferes with escaping from editor switcher
+  { "key": "ctrl+shift+a", "command": "workbench.view.extension.claude-sidebar-secondary" },
+  { "key": "ctrl+shift+a", "command": "workbench.action.closePanel", "when": "claude-vscode.sideBarActive && !editorAreaFocus && !editorFocus && !focusedView && !panelFocus" },
+  { "key": "ctrl+shift+enter", "command": "workbench.action.toggleMaximizedPanel", "when": "claude-vscode.sideBarActive && !editorAreaFocus && !editorFocus && !focusedView && !panelFocus" },
+  { "key": "ctrl+shift+up", "command": "claude-vscode.previousPrompt", "when": "claude-vscode.sideBarActive && !editorAreaFocus && !editorFocus && !focusedView && !panelFocus" },
+  { "key": "ctrl+shift+down", "command": "claude-vscode.nextPrompt", "when": "claude-vscode.sideBarActive && !editorAreaFocus && !editorFocus && !focusedView && !panelFocus" },
 ]
