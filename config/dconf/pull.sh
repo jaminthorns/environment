@@ -1,4 +1,4 @@
-function filter_values() {
+function filter_values {
   local values=$1
   local filters_path=$2
   local line_function=$3
@@ -23,7 +23,7 @@ function filter_values() {
   done <<< "$values"
 }
 
-function include_line() {
+function include_line {
   local line=$1
   local section_line=$2
   local section=$3
@@ -46,7 +46,7 @@ function include_line() {
   fi
 }
 
-function exclude_line() {
+function exclude_line {
   local line=$1
   local section_line=$2
   local section=$3
@@ -69,11 +69,11 @@ function exclude_line() {
 }
 
 for file in $(ls -I "*.exclude" -I "*.include" schemas); do
-  local schema=$(basename -s .ini $file)
-  local path=/$(echo $schema | sed -e 's/\./\//g')/
-  local values=$(dconf dump $path)
+  schema=$(basename -s .ini $file)
+  path=/$(echo $schema | sed -e 's/\./\//g')/
+  values=$(dconf dump $path)
 
-  local print=0
+  print=0
 
   if [[ -e schemas/$schema.include ]]; then
     values=$(filter_values "$values" "schemas/$schema.include" include_line)
