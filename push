@@ -14,7 +14,7 @@ function copy {
 }
 
 function on_push {
-  run_script "$1"
+  run_script "$@"
 }
 
 function on_pull {

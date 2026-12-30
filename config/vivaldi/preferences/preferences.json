@@ -1,0 +1,64 @@
+{
+  "vivaldi": {
+    "actions": [
+      {
+        "COMMAND_READERVIEW_TOGGLE": {
+          "shortcuts": [
+            "ctrl+shift+'"
+          ]
+        },
+        "COMMAND_SHOW_WORKSPACE_MENU": {
+          "shortcuts": [
+            "ctrl+shift+\\"
+          ]
+        },
+        "COMMAND_TAB_SWITCH_BACK_SETTING": {
+          "shortcuts": [
+            "ctrl+shift+tab",
+            "ctrl+shift+left"
+          ]
+        },
+        "COMMAND_TAB_SWITCH_FORWARD_SETTING": {
+          "shortcuts": [
+            "ctrl+tab",
+            "ctrl+shift+right"
+          ]
+        },
+        "COMMAND_WORKSPACE_SWITCH_BACK_ORDER": {
+          "shortcuts": [
+            "ctrl+shift+]"
+          ]
+        },
+        "COMMAND_WORKSPACE_SWITCH_FORWARD_ORDER": {
+          "shortcuts": [
+            "ctrl+shift+["
+          ]
+        }
+      }
+    ],
+    "keyboard": {
+      "shortcuts": {
+        "browser_priority_list": [
+          "ctrl+t",
+          "ctrl+w",
+          "ctrl+q",
+          "ctrl+n",
+          "ctrl+shift+t",
+          "ctrl+shift+n",
+          "ctrl+shift+w",
+          "ctrl+tab",
+          "ctrl+shift+tab"
+        ]
+      }
+    },
+    "webpages": {
+      "reader": {
+        "style": {
+          "fontFamily": "serif",
+          "fontSize": 1.8,
+          "themeStyle": "theme"
+        }
+      }
+    }
+  }
+}

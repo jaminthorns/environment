@@ -23,6 +23,9 @@ if os_status linux-desktop; then
   copy run_or_raise "$HOME/.config/run-or-raise"
   copy systemd/services "$HOME/.config/systemd/user"
 
+  on_push vivaldi/preferences/push.sh "$HOME/.config/vivaldi/Default/Preferences"
+  on_pull vivaldi/preferences/pull.sh "$HOME/.config/vivaldi/Default/Preferences"
+
   on_push dconf/push.sh
   on_pull dconf/pull.sh
 

@@ -1,0 +1,10 @@
+.vivaldi.actions[0].COMMAND_READERVIEW_TOGGLE
+.vivaldi.actions[0].COMMAND_SHOW_WORKSPACE_MENU
+.vivaldi.actions[0].COMMAND_TAB_SWITCH_BACK_SETTING
+.vivaldi.actions[0].COMMAND_TAB_SWITCH_FORWARD_SETTING
+.vivaldi.actions[0].COMMAND_WORKSPACE_SWITCH_BACK_ORDER
+.vivaldi.actions[0].COMMAND_WORKSPACE_SWITCH_FORWARD_ORDER
+.vivaldi.keyboard.shortcuts.browser_priority_list
+.vivaldi.webpages.reader.style.fontFamily
+.vivaldi.webpages.reader.style.fontSize
+.vivaldi.webpages.reader.style.themeStyle
